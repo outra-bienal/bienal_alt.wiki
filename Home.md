@@ -1,1 +1,1 @@
-Welcome to the bienal_alt wiki!
+Bem-vindos à wiki do projeto Outra 33 Bienal de São Paulo.
