@@ -1,1 +1,0 @@
-Bem-vindos à wiki do projeto Outra 33 Bienal de São Paulo.
