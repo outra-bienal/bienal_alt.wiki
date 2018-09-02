@@ -10,6 +10,9 @@ Plataforma para fazer a análise das imagens utilizadas pelas ações dos Regist
 
 Acesse o [repositório aqui](https://github.com/outra-bienal/bienal-art-analyser)
 
+## bienal-art-decoder
+Aplicação frontend que consome a API do bienal-art-analyser. Accesse o [repositório aqui](https://github.com/outra-bienal/biennal-art-decoder)
+
 ## noise-bot
 Robô para o Twitter implementado em Python. A inteligência do robô foi treinada utilizando [char-rnnhttps://github.com/karpathy/char-rnn) sendo alimentada com textos dos catálogos de edições anteriores da Bienal. Acesse o [respositório aqui](https://github.com/outra-bienal/noise-bot).
 
