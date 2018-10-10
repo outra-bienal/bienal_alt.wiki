@@ -13,6 +13,9 @@ Acesse o [repositório aqui](https://github.com/outra-bienal/bienal-art-analyser
 ## bienal-art-decoder
 Aplicação frontend que consome a API do bienal-art-analyser. Accesse o [repositório aqui](https://github.com/outra-bienal/biennal-art-decoder)
 
+## bienal-cli
+Cliente Python para a API exposta pelo serviço `bienal-art-analyser`. Acesse o [repositório aqui](https://github.com/outra-bienal/bienal-cli)
+
 ## noise-bot
 Robô para o Twitter implementado em Python. A inteligência do robô foi treinada utilizando [char-rnnhttps://github.com/karpathy/char-rnn) sendo alimentada com textos dos catálogos de edições anteriores da Bienal. Acesse o [respositório aqui](https://github.com/outra-bienal/noise-bot).
 
@@ -28,3 +31,4 @@ Além dos repositórios criados, tivemos que fazer forks de alguns outros projet
 - [Darknet](https://github.com/outra-bienal/darknet) - fork para analisar múltiplas imagens em uma só rodada;
 - [Detectron](https://github.com/outra-bienal/detectron) - fork para customizar o PDF gerado como saída;
 - [wcag-contrast-ratio](https://github.com/outra-bienal/wcag-contrast-ratio) - fork para adicionar uma nova funcionalidade (PR aberto [aqui](https://github.com/gsnedders/wcag-contrast-ratio/pull/4));
+- [Video-Caption-with-Neuraltalk2](https://github.com/outra-bienal/Video-Caption-with-Neuraltalk2) - fork para gerar as legendas para os Percursos Verborrágicos
