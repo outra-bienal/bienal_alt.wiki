@@ -17,7 +17,7 @@ Aplicação frontend que consome a API do bienal-art-analyser. Accesse o [reposi
 Cliente Python para a API exposta pelo serviço `bienal-art-analyser`. Acesse o [repositório aqui](https://github.com/outra-bienal/bienal-cli)
 
 ## noise-bot
-Robô para o Twitter implementado em Python. A inteligência do robô foi treinada utilizando [char-rnnh])ttps://github.com/karpathy/char-rnn) sendo alimentada com textos dos catálogos de edições anteriores da Bienal. Acesse o [respositório aqui](https://github.com/outra-bienal/noise-bot).
+Robô para o Twitter implementado em Python em [@outra33bienal](https://twitter.com/outra33bienal). A inteligência do robô foi treinada utilizando [char-rnnh](https://github.com/karpathy/char-rnn) sendo alimentada com textos dos catálogos de edições anteriores da Bienal. Acesse o [respositório aqui](https://github.com/outra-bienal/noise-bot).
 
 ## bienal-toolbox
 Um repositório para organizar uma série de scripts Python que foram criados para realizar tarefas diversas como, por exemplo, rodar detecções nas imagens utilizando o YOLO.
